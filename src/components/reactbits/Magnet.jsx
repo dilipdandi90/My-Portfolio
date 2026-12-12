@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react';
 
 /**
  * React Bits — Magnet
- * Smoothly pulls interactive elements toward the pointer within range.
+ * Smoothly pulls interactive elements toward the pointer within range (auto-disabled on touch devices).
  */
 export default function Magnet({
   children,
@@ -21,7 +21,8 @@ export default function Magnet({
     if (disabled) return undefined;
 
     const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    if (prefersReduced) return undefined;
+    const isCoarsePointer = window.matchMedia('(pointer: coarse)').matches;
+    if (prefersReduced || isCoarsePointer) return undefined;
 
     const handleMouseMove = (e) => {
       if (!magnetRef.current) return;
@@ -50,7 +51,7 @@ export default function Magnet({
   const ty = disabled ? 0 : position.y;
 
   return (
-    <div ref={magnetRef} className={`inline-block ${className}`}>
+    <div ref={magnetRef} className={className || 'inline-block'}>
       <div
         style={{
           transform: `translate3d(${tx}px, ${ty}px, 0)`,

@@ -150,19 +150,7 @@ export default function KineticStackRibbon({ rowOne = [], rowTwo = [] }) {
         className="pointer-events-none absolute top-1/2 h-48 w-96 -translate-y-1/2 rounded-full bg-red-600/15 blur-[80px]"
       />
 
-      {/* Subtle top label */}
-      <div className="mx-auto mb-5 flex max-w-6xl items-center justify-between px-6">
-        <span className="text-xs font-semibold tracking-wide text-red-400">
-          Interactive Tech Flow · Scroll to accelerate, hover to pause
-        </span>
-        <span className="hidden items-center gap-1.5 text-xs text-zinc-500 sm:inline-flex">
-          <span>Frontend</span>
-          <ChevronRight className="h-3.5 w-3.5 text-red-500" />
-          <span>API</span>
-          <ChevronRight className="h-3.5 w-3.5 text-red-500" />
-          <span>Cloud</span>
-        </span>
-      </div>
+    
 
       {/* Counter-scrolling kinetic badge tracks */}
       <div className="relative space-y-3">

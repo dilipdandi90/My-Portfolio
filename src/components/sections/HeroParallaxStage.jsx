@@ -83,13 +83,13 @@ export default function HeroParallaxStage() {
             </span>
           </div>
 
-          <h1 className="text-[clamp(1.58rem,5.4vw,4.9rem)] leading-[1.06] font-extrabold tracking-tight text-[#f4f1ea] whitespace-nowrap">
+          <h1 className="text-[clamp(2.2rem,8.3vw,4.9rem)] max-[385px]:text-[1.95rem] leading-[1.04] font-extrabold tracking-[-0.03em] text-[#f4f1ea] whitespace-nowrap sm:tracking-tight">
             <SplitText
               text="Dilip Santosh"
               tag="span"
               delay={24}
               duration={0.62}
-              className="mr-2 sm:mr-4"
+              className="mr-1.5 sm:mr-4"
             />
             <SplitText
               text="Dandi"

@@ -263,8 +263,7 @@ export default function ContactFooter() {
         {/* Bottom signature bar */}
         <div className="mt-20 flex flex-wrap items-center justify-between gap-4 border-t border-white/10 pt-8 text-sm text-zinc-400">
           <p>
-            © {new Date().getFullYear()} {profile.name} · Built with React, React Bits &amp;
-            Motion
+            © {new Date().getFullYear()} {profile.name}
           </p>
           <button
             type="button"
